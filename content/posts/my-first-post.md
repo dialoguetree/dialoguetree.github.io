@@ -1,7 +1,7 @@
 +++
 title = 'My First Post'
 date = 2026-07-27T22:28:15-04:00
-draft = true
+draft = false
 +++
 
 ## Introduction
